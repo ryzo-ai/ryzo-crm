@@ -1,37 +1,47 @@
-# Ryzo CRM
+<h1 align="center">Ryzo CRM</h1>
 
-> **A CRM where people and AI agents work in the same system.**
+<p align="center"><b>A CRM where people and AI agents work in the same system.</b></p>
 
-Ryzo built this CRM for its own sales and client work, and uses it every day. Email, calendar, meetings, proposals and invoices come together around one client, so both people and agents know what is going on.
+<p align="center"><a href="https://ryzo.nl">Website</a> · <a href="https://ryzo.nl/contact">Contact</a> · <a href="https://github.com/ryzo-ai">More from Ryzo</a></p>
 
-**Status:** internal product, in daily use at [Ryzo](https://ryzo.nl)
+<p align="center"><img src="images/pipeline.png" width="900" alt="Five deal stages, from discovery to won, with the automatic action for each stage."></p>
 
-## A pipeline that prepares the work
+> [!NOTE]
+> Ryzo CRM is an internal product. Ryzo uses it every day for its own sales and client work.
 
-![Five deal stages, from discovery to won, with the automatic action for each stage.](images/pipeline.png)
+## About Ryzo CRM
 
-Each deal stage has its own requirements, tasks and automatic actions. New business, outbound and renewals have separate pipelines.
+Email, calendar, meetings, proposals and invoices come together around one client, so both people and agents know what is going on. Each deal stage has its own requirements, tasks and automatic actions.
 
-## How it is built up
+## Features
+
+| Feature | What it does |
+|---|---|
+| **Pipelines** | Separate pipelines for new business, outbound and renewals. |
+| **Booking tool** | Lets clients pick a time and sends reminders by email. |
+| **Proposal builder** | Uses one catalogue of services and prices. The client can accept online. |
+| **Contracts** | Puts contracts together from fixed clauses, for signing online. |
+| **Today** | Ranks what needs attention and gives the reason. |
+| **Tools for agents** | Gives AI agents limited permissions and logs every call. |
+
+## How it works
 
 ![Five layers, from one database at the bottom to people who decide at the top.](images/layers.png)
 
-- **Booking tool:** clients pick a time, and reminders go out by email.
-- **Proposal builder:** services and prices come from one catalogue, and the client can accept online.
-- **Contracts:** put together from fixed clauses and signed online.
-- **Today:** what needs attention, ranked, with the reason.
-- **Tools for agents:** limited permissions, and every call is logged.
+Agents prepare the work. A person approves it before anything goes to a client.
 
-## What we learned
+## Tech stack
 
-Agree on what words mean first. People and agents can only use the same numbers once a term like "qualified lead" has one definition.
+- [TypeScript](https://www.typescriptlang.org)
+- [Next.js](https://nextjs.org) and [React](https://react.dev)
+- [PostgreSQL](https://www.postgresql.org)
 
-## Built with
+## Security
 
-TypeScript, Next.js, React and PostgreSQL.
+Found a security problem? Please don't open a public issue or pull request. [Contact us](https://ryzo.nl/contact) instead.
 
-## About this repository
+## License
 
-This is a showcase: a description and drawings only. The source code is private, and this page contains no customer data.
+Copyright © 2026 Ryzo. All rights reserved.
 
-Copyright © 2026 Ryzo. All rights reserved. No licence is granted to use the text or images.
+This repository describes the product. The source code is private, and no customer data is included.
